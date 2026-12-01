@@ -1,0 +1,13 @@
+Problem: Sum, Difference, Product, Division and Modulo.
+A, B = map(int, input().split())
+print(A + B)
+print(A - B)
+print(A * B)
+if A<0 or B < 0:
+    Q = abs(A) // abs(B)
+    M = abs(A) % abs(B)
+    print(Q*-1)
+    print(M*-1)
+else:
+    print(A//B)
+    print(A%B)
