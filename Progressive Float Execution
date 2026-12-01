@@ -1,0 +1,10 @@
+#Progressive Float Execution
+import struct
+number=float(input())
+number=struct.unpack('f',struct.pack('f',number))[0]
+print(f"{number:.5f}")
+print(f"{number:.4f}")
+print(f"{number:.3f}")
+print(f"{number:.2f}")
+print(f"{number:.1f}")
+print(f"{number:.0f}")
