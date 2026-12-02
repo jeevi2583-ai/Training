@@ -1,0 +1,15 @@
+#Shape Area Calculation
+a = int(input())
+l = int(input())
+b = int(input())
+r = int(input())
+B = int(input())
+h = int(input())
+print("Area of Square=" + str(a * a))
+print("Area of Rectangle=" + str(l * b))
+print("Area of Circle=" + format(3.14 * r * r, ".2f"))
+triangle = B * h / 2
+if triangle.is_integer():
+    triangle = int(triangle)
+
+print("Area of Triangle=" + str(triangle))
