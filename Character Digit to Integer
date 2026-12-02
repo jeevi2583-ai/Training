@@ -1,0 +1,3 @@
+#Character Digit to Integer
+ch = input()
+print(int(ch))
