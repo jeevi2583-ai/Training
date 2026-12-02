@@ -1,0 +1,13 @@
+#Shape Perimeter Calculation Program
+a = int(input())
+l = int(input())
+w = int(input())
+r = int(input())
+s1 = int(input())
+s2 = int(input())
+b = int(input())
+
+print(4 * a)
+print(2 * (l + w))
+print(format(2 * 3.14 * r, ".2f"))
+print(s1 + s2 + b)
