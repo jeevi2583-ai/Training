@@ -1,0 +1,7 @@
+#student mark pecentage
+marks = float(input())
+total = int(input())
+
+percentage = (marks / total) * 100
+
+print("Percentage: {:.2f}".format(percentage))
