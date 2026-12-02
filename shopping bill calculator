@@ -1,0 +1,14 @@
+#shopping bill calculator
+a = float(input())
+b = float(input())
+
+total = a + b
+
+print("Total Bill:", total)
+
+if a > b:
+    print("Higher Price:", a)
+    print("Lower Price:", b)
+else:
+    print("Higher Price:", b)
+    print("Lower Price:", a)
