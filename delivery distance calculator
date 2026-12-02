@@ -1,0 +1,7 @@
+#delivery distance calculator
+  length = float(input())
+width = float(input())
+area = length * width
+perimeter = 2 * (length + width)
+print("Area: {:.2f}".format(area))
+print("Perimeter: {:.2f}".format(perimeter))
