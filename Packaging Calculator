@@ -1,0 +1,7 @@
+#Packaging Calculator
+items = int(input())
+capacity = int(input())
+boxes = items // capacity
+if items % capacity != 0:
+    boxes = boxes + 1
+print("Minimum Boxes:", boxes)
