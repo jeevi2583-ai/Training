@@ -1,0 +1,12 @@
+#Calculate Total and Average Marks
+name = input()
+mark1 = int(input())
+mark2 = int(input())
+mark3 = int(input())
+mark4 = int(input())
+mark5 = int(input())
+total = mark1+mark2+mark3+mark4+mark5
+average = total/5
+print(f"Student Name: {name}")
+print(f"Total Marks: {total}")
+print(f"Average Marks: {average:.2f}")
