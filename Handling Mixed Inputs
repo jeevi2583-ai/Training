@@ -1,0 +1,6 @@
+#Handling Mixed Inputs
+num = int(input())
+sentence = input()
+
+print(num)
+print(sentence)
