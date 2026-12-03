@@ -1,0 +1,197 @@
+#Online Shopping Discount System
+a = int(input())
+if a >10000:
+  dis = a *0.2
+elif a >=5000:
+  dis = a *0.1
+elif a >=2000:
+  dis = a *0.05
+else:
+  dis = 0
+bill = a -dis
+print(f"Discount Amount: {dis:.2f}")
+print(f"Final Bill: {bill:.2f}")
+
+#Student Grade Calculation
+m1=int(input())
+m2=int(input())
+m3=int(input())
+m4=int(input())
+m5=int(input())
+total = m1 + m2 + m3 + m4 + m5
+avg = total / 5
+if avg >= 90:
+    grade = "A"
+elif avg >= 80:
+    grade = "B"
+elif avg >= 70:
+    grade = "C"
+elif avg >= 60:
+    grade = "D"
+elif avg >= 50:
+    grade = "E"
+else:
+    grade = "Fail"
+print("Total Marks:", total)
+print(f"Average Marks: {avg:.2f}")
+print("Grade:", grade)
+
+#ATM Withdrawal System
+bal = int(input())
+w = int(input())
+if w <= 0:
+    print("Invalid withdrawal amount")
+elif w % 100 != 0:
+    print("Withdrawal amount must be a multiple of 100")
+elif bal < w:
+    print("Insufficient balance")
+elif bal - w < 1000:
+    print("Minimum balance of Rs. 1000 must be maintained")
+else:
+    bal = bal - w
+    print("Remaining Balance:", bal)
+#Electricity Bill Calculation
+units = int(input())
+if units <= 100:
+    bill = units * 2
+elif units <= 200:
+    bill = (100 * 2) + (units - 100) * 3
+elif units <= 300:
+    bill = (100 * 2) + (100 * 3) + (units - 200) * 5
+else:
+    bill = (100 * 2) + (100 * 3) + (100 * 5) + (units - 300) * 7
+print("Electricity Bill: Rs.", bill)
+
+#Employee Bonus Calculation
+salary = float(input())
+exp = int(input())
+
+if exp > 10:
+    bonus = salary * 20 / 100
+elif exp >= 6:
+    bonus = salary * 15 / 100
+elif exp >= 3:
+    bonus = salary * 10 / 100
+else:
+    bonus = salary * 5 / 100
+
+final_salary = salary + bonus
+
+print("Bonus: Rs.", bonus)
+print("Final Salary: Rs.", final_salary
+
+#Leap Year Identification
+year = int(input())
+if (year % 400 == 0) or (year % 4 == 0 and year % 100 != 0):
+    print("Leap Year")
+else:
+    print("Not a Leap Year")
+
+#Traffic Signal Management
+signal = input()
+if signal == "Red":
+    print("Stop")
+elif signal == "Yellow":
+    print("Get Ready")
+elif signal == "Green":
+    print("Go")
+else:
+    print("Invalid signal")
+
+#Employee Attendance Eligibility
+
+totaldays=(input())
+presentdays=int(input())
+percentage=(presentdays / totaldays) * 100
+print(f"Attendance Percentage: {percentage:.2f}%")
+if percentage>=95:
+    print("Excellent Attendance")
+elif percentage >= 85:
+    print("Good Attendance")
+elif percentage >= 75:
+    print("Eligible for Examination")
+else:
+    print("Not Eligible")
+
+#Bank Interest Calculation
+d = float(input())
+if d > 500000:
+    r = 0.08
+elif d >= 200000:
+    r = 0.06
+elif d >= 50000:
+    r = 0.04
+else:
+    r = 0.02
+i = d * r
+m = d + i
+print("Annual Interest: Rs. {:.2f}".format(i))
+print("Maturity Amount: Rs. {:.2f}".format(m))
+
+#Number Classification
+
+n = int(input())
+if n > 0:
+    print("Positive")
+elif n < 0:
+    print("Negative")
+else:
+    print("Zero")
+if n % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
+
+#Water Tank Monitoring
+n = int(input())
+if n == 0:
+    print("Empty Tank")
+elif n <= 25:
+    print("Low Water")
+elif n <= 75:
+    print("Medium Water")
+elif n <= 99:
+    print("High Water")
+else:
+    print("Tank Full")
+
+#Mobile Recharge Plan Selection
+
+n = int(input())
+if n == 1:
+    print("Plan Price: Rs. 199")
+    print("Daily Data: 1 GB/day")
+    print("Validity: 28 days")
+elif n == 2:
+    print("Plan Price: Rs. 299")
+    print("Daily Data: 2 GB/day")
+    print("Validity: 28 days")
+elif n == 3:
+    print("Plan Price: Rs. 499")
+    print("Daily Data: 3 GB/day")
+    print("Validity: 56 days")
+else:
+    print("Invalid Plan")
+
+#Parking Fee Calculation
+
+n = int(input())
+if n <= 2:
+    fee = n * 30
+elif n <= 5:
+    fee = (2 * 30) + (n - 2) * 50
+else:
+    fee = (2 * 30) + (3 * 50) + (n - 5) * 40
+print(f"Parking Fee: Rs. {fee}")
+
+#Insurance Eligibility
+age=int(input())
+if age<18 orage>60:
+    print("Not Eligible")
+elif age <= 30:
+    print("Premium:Rs.5000")
+elif age <= 45:
+    print("Premium:Rs.7000")
+else:
+    print("Premium:Rs.10000")
+
